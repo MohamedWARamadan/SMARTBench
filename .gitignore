@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.vscode/
+.idea/
+*.log
+# local datasets / training runs
+**/YOLO_READY*/
+**/runs/
+yolov8n.pt

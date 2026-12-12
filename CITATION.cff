@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use SMARTBench, please cite it as below."
+title: "SMARTBench: An AI-Enhanced Augmented Reality Framework for Interactive Parametric Timber Fabrication"
+type: software
+authors:
+  - family-names: Ramadan
+    given-names: Mohamed W. A.
+    affiliation: "OTH Regensburg"
+  - family-names: Linner
+    given-names: Thomas
+    affiliation: "OTH Regensburg"
+  - family-names: Weininger
+    given-names: Florian
+    affiliation: "OTH Regensburg"
+date-released: 2026-07-26
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/MohamedWARamadan/SMARTBench"
+keywords:
+  - augmented reality
+  - computer vision
+  - parametric design
+  - timber fabrication
+  - YOLOv8
+  - Rhino

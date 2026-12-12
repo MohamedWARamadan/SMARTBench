@@ -1,0 +1,9 @@
+# Drill model classes (images not included in this repository)
+path: YOLO_READY_DATASET
+train: images/train
+val: images/val
+nc: 3
+names:
+  0: drill_handle
+  1: drill_body
+  2: drill_tip

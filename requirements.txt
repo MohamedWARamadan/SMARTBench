@@ -1,0 +1,8 @@
+# SMARTBench runtime
+opencv-python>=4.8
+numpy>=1.24
+rhino3dm>=8.0
+ultralytics>=8.0
+# tkinter ships with the standard Python installer on Windows
+# training scripts additionally use:
+pyyaml>=6.0

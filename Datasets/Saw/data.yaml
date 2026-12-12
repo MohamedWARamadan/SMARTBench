@@ -1,0 +1,9 @@
+# Saw model classes (images not included in this repository)
+path: YOLO_READY_SAW
+train: images/train
+val: images/val
+nc: 3
+names:
+  0: saw_handle
+  1: saw_metal_body
+  2: saw_teeth
